@@ -23,7 +23,7 @@
         "sonata-project/doctrine-orm-admin-bundle": "^4",
         "sonata-project/form-extensions": "^2",
         "spyck/automation-bundle": "^1",
-        "spyck/sonata-extension": "dev-main",
+        "spyck/sonata-extension": "^1",
         "symfony/framework-bundle": "^7.4|^8.1"
     },
     "require-dev": {
